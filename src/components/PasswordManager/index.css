@@ -1,0 +1,231 @@
+.list-item {
+  background-color: #454f84;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 10px;
+  width: 200px;
+  list-style: none;
+}
+
+.list-item button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: auto;
+  background-color: #9ba9eb;
+}
+.logo {
+  text-align: left;
+}
+.logo-image {
+  height: 50px;
+  width: 150px;
+  padding: 10px;
+  margin: auto;
+}
+.entire-password {
+  display: flex;
+  flex-direction: column;
+  background-color: #5763a5;
+  padding: auto;
+  margin: 10px;
+  width: 800px;
+  border-radius: 8px;
+}
+.password {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: #5763a5;
+  padding: auto;
+  margin: auto;
+  width: 800px;
+  border-radius: 8px;
+}
+.add-password {
+  background-color: #454f84;
+  color: #ffffff;
+  border-radius: 15px;
+  margin: 8px;
+  padding: 10px;
+}
+.head {
+  font-size: 15px;
+  margin: auto;
+  padding: 10px;
+}
+.img {
+  height: 300px;
+}
+.item {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: row;
+  height: 25px;
+  width: auto;
+  border-radius: 5px;
+  margin: 5px;
+  padding: 5px;
+}
+.button-div {
+  text-align: right;
+}
+.button {
+  color: #ffffff;
+  background-color: #0b69ff;
+  padding: 5px;
+  border-radius: 0px;
+  border-color: #0b69ff;
+}
+.navbar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  padding: 15px 20px;
+  color: white;
+}
+
+.Num {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.heading {
+  font-size: 18px;
+  margin: 0;
+}
+
+.numbers {
+  background-color: #6f7db3;
+  border: none;
+  border-radius: 10px;
+  padding: 2px 8px;
+  font-size: 12px;
+  color: white;
+}
+
+.item-search {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.item-search img {
+  width: 16px;
+  margin-right: 5px;
+}
+
+.item-search input {
+  border: none;
+  outline: none;
+}
+
+hr {
+  border: none;
+  height: 5px;
+  background-color: #7a86b6;
+}
+.ss {
+  margin: 10px;
+}
+.show-password {
+  color: #ffffff;
+  font-weight: bold;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+.s-p-h {
+  font-size: 20px;
+  margin: auto;
+}
+#showpasswords {
+  margin: 10px;
+  padding: 100px;
+}
+
+.container {
+  padding: 20px;
+}
+
+.password {
+  justify-content: space-between;
+}
+
+.add-password {
+  width: 40%;
+}
+
+.user-login-img {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.item input {
+  width: 100%;
+}
+
+.ss {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.show-password {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  margin-right: 20px;
+}
+
+#showpasswords {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  padding: 0;
+  margin: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+li {
+  background-color: #454f84;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 10px;
+  width: 200px;
+}
+
+li button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.no-passwords-view {
+  text-align: center;
+  margin: 20px;
+}
+.image {
+  height: 300px;
+}
+.image-p {
+  color: #ffffff;
+}
